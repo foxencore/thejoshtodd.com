@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://foxencore.github.io/thejoshtodd.com/sitemap.xml

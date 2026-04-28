@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "thejoshtodd.com",
+    "description": "",
+    "home_page_url": "https://foxencore.github.io/thejoshtodd.com",
+    "feed_url": "https://foxencore.github.io/thejoshtodd.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Josh Todd"
+    },
+    "items": [
+        {
+            "id": "https://foxencore.github.io/thejoshtodd.com/hello-world.html",
+            "url": "https://foxencore.github.io/thejoshtodd.com/hello-world.html",
+            "title": "Hello World",
+            "summary": "Test Post Please Ignore",
+            "content_html": "<p>Test Post Please Ignore</p>",
+            "author": {
+                "name": "Josh Todd"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-04-28T10:02:02-05:00",
+            "date_modified": "2026-04-28T10:02:02-05:00"
+        }
+    ]
+}

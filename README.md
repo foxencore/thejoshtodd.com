@@ -1,2 +1,0 @@
-# thejoshtodd.com
-Personal Homepage

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>thejoshtodd.com</title>
+    <link href="https://foxencore.github.io/thejoshtodd.com/feed.xml" rel="self" />
+    <link href="https://foxencore.github.io/thejoshtodd.com" />
+    <updated>2026-04-28T10:02:02-05:00</updated>
+    <author>
+        <name>Josh Todd</name>
+    </author>
+    <id>https://foxencore.github.io/thejoshtodd.com</id>
+
+    <entry>
+        <title>Hello World</title>
+        <author>
+            <name>Josh Todd</name>
+        </author>
+        <link href="https://foxencore.github.io/thejoshtodd.com/hello-world.html"/>
+        <id>https://foxencore.github.io/thejoshtodd.com/hello-world.html</id>
+
+        <updated>2026-04-28T10:02:02-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Test Post Please Ignore
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Test Post Please Ignore</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
